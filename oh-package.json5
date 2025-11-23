@@ -1,0 +1,9 @@
+{
+  "name": "dd-workout",
+  "version": "1.0.0",
+  "description": "Workout companion app for HUAWEI WATCH FIT 4",
+  "main": "",
+  "author": "",
+  "license": "ISC",
+  "dependencies": {}
+}
